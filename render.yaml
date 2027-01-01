@@ -1,0 +1,18 @@
+# Render 静态站部署定义（前端）
+# 在 Render 用「New → Blueprint」连本仓库即可按此文件创建 Static Site
+services:
+  - type: web
+    name: online-issue-web
+    runtime: static
+    branch: main
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      # 构建期注入，指向后端 Render 服务的公网地址（例如 https://online-issue-api.onrender.com）
+      - key: VITE_API_BASE_URL
+        sync: false
+    routes:
+      # SPA：任意路径找不到静态文件时回退到 index.html，交给 vue-router
+      - type: rewrite
+        source: /*
+        destination: /index.html
