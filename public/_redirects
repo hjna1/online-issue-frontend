@@ -1,0 +1,3 @@
+# Cloudflare Pages：SPA 回退（vue-router history 模式）
+# 静态资源不存在时回退到 index.html，交给前端路由处理
+/* /index.html 200
