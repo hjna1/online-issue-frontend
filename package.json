@@ -41,7 +41,7 @@
     "lint-staged": "17.7.1",
     "postcss-html": "2.0.1",
     "prettier": "3.10.3",
-    "sass-embedded": "1.109.0",
+    "sass-embedded": "2.3.0",
     "stylelint": "18.3.0",
     "stylelint-config-html": "2.0.0",
     "stylelint-config-recommended": "19.1.0",
